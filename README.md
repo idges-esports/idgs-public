@@ -1,3 +1,4 @@
 # idgs-public
 
-Scaffold landing in PR #1. Live now at https://idgs-public.vercel.app.
+Public website for the Indian Digital Gaming Society. Next.js 15 (App Router) + Supabase.
+Live: https://idgs-public.vercel.app
